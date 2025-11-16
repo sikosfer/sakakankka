@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Önemli Bilgilendirme</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 80px;
+    background: #f0f0f0;
+}
+#box {
+    background: white;
+    width: 350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+#surprise {
+    display: none;
+    font-size: 24px;
+    color: #ff0066;
+    margin-top: 20px;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div id="box">
+    <h2>Bilgiler Yükleniyor...</h2>
+    <p>Lütfen bekleyin...</p>
+</div>
+
+<div id="surprise">
+    🎉 Sürpriz!  
+    <br><br>
+    Sen dünyanın en kolay trollenen insanısın 😂
+</div>
+
+<script>
+setTimeout(() => {
+    document.getElementById("box").style.display = "none";
+    document.getElementById("surprise").style.display = "block";
+}, 3000); // 3 saniye sonra sürpriz çıkıyor
+</script>
+
+</body>
+</html>
